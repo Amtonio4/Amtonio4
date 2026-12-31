@@ -9,7 +9,7 @@ I build web APIs and interfaces with **Python / FastAPI**, **TypeScript / JavaSc
 - **Backend:** Python, FastAPI, Node.js, Express, REST APIs
 - **Frontend:** React, TypeScript, JavaScript, Expo Web / React Native Web, HTML/CSS
 - **Data:** PostgreSQL, MongoDB
-- **Cloud & ops:** AWS, Docker, Linux (Red Hat), Vercel, Render, Git / GitHub
+- **Cloud & ops:** AWS, Docker, Linux, Vercel, Render, Git / GitHub
 - **AI / agentic:** Gemini API, Model Context Protocol (MCP), custom tool schemas, function/tool calling, AI-assisted dev workflows (OpenCode, Claude Code, GitHub Copilot, Codex)
 
 ## Selected projects
@@ -27,7 +27,6 @@ I build web APIs and interfaces with **Python / FastAPI**, **TypeScript / JavaSc
 - **Java Fundamentals — Oracle Academy** (Award of Completion, June 2026)
 - **APTIS English B2 — British Council** (2025)
 - **AWS Academy Cloud Foundations**
-- **Red Hat System Administration I (Red Hat)**
 
 ## Contact
 
